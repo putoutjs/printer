@@ -75,7 +75,8 @@
     "#type-checker/report": "./lib/tokenize/type-checker/report.js",
     "#type-checker/when-tests-ends": "./lib/tokenize/type-checker/when-tests-ends.js",
     "#is-concatenation": "./lib/tokenize/expressions/binary-expression/is-concatenation.js",
-    "#comments": "./lib/tokenize/comments/comments.js"
+    "#comments": "./lib/tokenize/comments/comments.js",
+    "#property-comments": "./lib/tokenize/comments/comments-printer/property-comments.js"
   },
   "devDependencies": {
     "@babel/parser": "^8.0.0",
