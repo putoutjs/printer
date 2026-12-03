@@ -1,3 +1,10 @@
+2026.12.03, v18.56.0
+
+feature:
+- c5cbb532 @putout/printer: ObjectPattern: as fn param
+- 685d63af @putout/printer: ArrayExpression: isTwoStringsDifferentLength: rm useless
+- bbbb132d @putout/printer: align conditional expressions to @putout/eslint-config
+
 2026.11.29, v18.55.2
 
 feature:
