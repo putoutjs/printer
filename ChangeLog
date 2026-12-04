@@ -1,3 +1,8 @@
+2026.12.05, v18.56.1
+
+fix:
+- fcf169f1 printer: avoid duplicating a comment shared by two JSX attributes
+
 2026.12.03, v18.56.0
 
 feature:
