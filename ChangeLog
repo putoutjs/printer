@@ -1,3 +1,8 @@
+2026.12.05, v18.56.4
+
+feature:
+- 468f060f ImportDeclaration: align with eslint-plugin-putout
+
 2026.12.05, v18.56.3
 
 fix:
