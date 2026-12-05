@@ -1,3 +1,8 @@
+2026.12.05, v18.56.6
+
+feature:
+- 4e7f5aa1 @putout/printer: BlockStatement inside ArrayExpression: indent
+
 2026.12.05, v18.56.5
 
 feature:
