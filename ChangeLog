@@ -1,3 +1,11 @@
+2026.12.05, v18.56.2
+
+feature:
+- 67837876 @putout/printer: BinaryExpression: do not break line after = for non-string + chains
+- 9d00d54f @putout/printer: BinaryExpression: linebreak style for || and && when a comment forces a line break
+- 4df6c28e @putout/printer: ExpressionStatement: comment: indent
+- 17e212d0 indent block body inside ExportDefaultDeclaration and declarator chains
+
 2026.12.05, v18.56.1
 
 fix:
