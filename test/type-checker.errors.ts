@@ -1,7 +1,7 @@
 import {createTypeChecker} from '#type-checker';
 
 // THROWS Expected 1-2 arguments, but got 3.
-createTypeChecker([], {}, {});
+createTypeChecker(['+: -> Program'], {}, {});
 
 // THROWS Expected 1-2 arguments, but got 0.
 createTypeChecker();

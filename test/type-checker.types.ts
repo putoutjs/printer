@@ -28,6 +28,7 @@ isEmptyBodyChecker({
 
 const isNotBlockStatement = createTypeChecker([
     ['-', 'BlockStatement'],
+    ['+', 'ExpressionStatement'],
 ]);
 
 isNotBlockStatement({
