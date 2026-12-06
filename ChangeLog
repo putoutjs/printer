@@ -1,3 +1,13 @@
+2026.12.06, v18.57.0
+
+fix:
+- 23672cc8 @putout/printer: ExpressionStatement: assignment: comment block before if: double indent
+- 717bc336 @putout/printer: ArrayPattern: nested inside inline  array pattern: indent
+- e45862f2 @putout/printer: ExportDefaultDeclaration: ArrowFunctionExpression:  newline before variable declaration
+
+feature:
+- ce21084f BinaryExpression: string concatenation: keep first operand on = line: align with eslint-plugin-putout
+
 2026.12.06, v18.56.7
 
 feature:
