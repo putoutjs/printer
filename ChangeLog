@@ -1,3 +1,8 @@
+2026.12.06, v18.56.7
+
+feature:
+- aad4048e @putout/printer: IfStatement: comment block after: indent
+
 2026.12.05, v18.56.6
 
 feature:
