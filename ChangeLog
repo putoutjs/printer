@@ -1,3 +1,11 @@
+2026.12.07, v18.57.2
+
+fix:
+- 757cc548 @putout/printer: ConditionalExpression: multiline
+
+feature:
+- 21364838 @putout/printer: ObjectPattern inside ForOfStatement: skip newline
+
 2026.12.07, v18.57.1
 
 fix:
