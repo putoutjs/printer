@@ -1,3 +1,12 @@
+2026.12.08, v18.57.4
+
+fix:
+- 1a683cdf @putout/printer: UnaryExpression: keep space before nested same-sign prefix operator (#10)
+
+feature:
+- e8ae640 @putout/printer: BinaryExpression: indent
+- 754d68c @putout/printer: ArrayExpression: tuple of 3 elements
+
 2026.12.08, v18.57.3
 
 fix:
