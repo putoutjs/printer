@@ -11,7 +11,7 @@ export default {
     'test:check': () => [env, `tape 'lib/**/*.spec.js' test/*.js 'rules/**/*.spec.js'`],
     'test:dts': () => 'check-dts test/*.ts',
     'watch:test': async () => [env, `nodemon -w lib -w test -x "${await cutEnv('test')}"`],
-    'lint': () => run('lint:*'),
+    'lint': () => run(['lint:redlint', 'lint:putout']),
     'lint:ai': () => 'ningen .',
     'lint:redlint': () => 'redlint fix',
     'lint:putout': () => 'putout .',
