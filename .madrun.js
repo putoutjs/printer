@@ -16,7 +16,10 @@ export default {
     'lint:redlint': () => 'redlint fix',
     'lint:putout': () => 'putout .',
     'fresh': () => run('lint', '--fresh'),
-    'fix:lint': () => run('fix:lint:*'),
+    'fix:lint': () => run([
+        'fix:lint:redlint',
+        'fix:lint:putout',
+    ]),
     'fix:lint:ai': () => run('lint:ai', '--fix'),
     'fix:lint:redlint': () => 'redlint fix',
     'fix:lint:putout': () => run('lint:putout', '--fix'),
