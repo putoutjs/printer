@@ -31,10 +31,10 @@ jobs:
         run: bun i --no-save
       - name: Init Madrun
         run: madrun --init
-      - name: Lint
-        run: redrun fix:lint
       - name: Lint AI
         uses: coderaiser/ningen@v1
+      - name: Lint
+        run: redrun fix:lint
       - name: Typos
         uses: coderaiser/typos.ai@v2
       - name: Commit fixes
