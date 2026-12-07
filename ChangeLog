@@ -1,3 +1,8 @@
+2026.12.08, v18.57.5
+
+feature:
+- c3ce5ad3 @putout/printer: BlockStatement: apply type checker
+
 2026.12.08, v18.57.4
 
 fix:
