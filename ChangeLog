@@ -1,3 +1,532 @@
+2026.12.08, v18.57.6
+
+fix:
+- 23ab3bb0 @putout/printer: ArrayExpression: multiline list of tuples
+- a60c1d44 @putout/printer: UnaryExpression: keep space before nested same-sign prefix operator (#10)
+- b75cc181 @putout/printer: ObjectExpression: keep parens at the start of a statement (#9)
+- 4bd6e8a6 @putout/printer: ConditionalExpression: multiline
+- 2ca5a125 @putout/printer: ExpressionStatement: trailing comment line: if consequent: newline (#8)
+- 23672cc8 @putout/printer: ExpressionStatement: assignment: comment block before if: double indent
+- 717bc336 @putout/printer: ArrayPattern: nested inside inline  array pattern: indent
+- e45862f2 @putout/printer: ExportDefaultDeclaration: ArrowFunctionExpression:  newline before variable declaration
+- 60a67ba4 ObjectPattern: indent
+- fcf169f1 printer: avoid duplicating a comment shared by two JSX attributes
+- 046df48e @putout/printer: comments: innerComments, leadingComments, trailingComments: null
+- 1b07524b @putout/printer: comments: return, throw, yield, await: argument
+- 9c23eb15 @putout/printer: comments: trailing block: own line: array, params, call
+- d0fb56b5 @putout/printer: ForInStatement: without block
+- 99e2d3ed @putout/printer: loops: inside Function
+- 2b3dae97 ArrayPattern: comma after RestElement
+- b3a154c9 @putout/printer: NewExpression: multiline concatenation argument
+- 0674b591 @putout/printer: MetaProperty: new.target printed as import.meta (#7)
+- 288335cb @putout/printer: ObjectPattern: crash on AssignmentPattern with pattern on the left (#7)
+- 31b5f48e @putout/printer: MemberExpression: parens lost around integer literal (#7)
+- 91630591 @putout/printer: ArrayExpression: trailing hole dropped (#7)
+- f21574b2 @putout/printer: CallExpression: space before array argument
+- 860f66f9 @putout/printer: CallExpression: multiline concatenation argument
+- f509fd69 @putout/printer: CallExpression: member callee not first argument
+- 669f5530 revert: jsx: " -> &quot - move to operator-jsx
+- 004c1ad3 jsx: " -> &quot;
+- c5404054 comments: parse-trailing-comments: no loc
+- 41c18081 @putout/printer: ConditionalExpression: inside CallExpression: not multiline
+- 9ade0b23 @putout/printer: types: Printer
+- 8134ac8f @putout/printer: json, sql
+- d0db3655 @putout/printer: jsx: CallExpression
+- 1059d1f6 @putout/printer: ClassDeclaration: Decorator
+- 579aff7c @putout/printer: dts: MaybeIndent
+- ea605579 @putout/printer: is-concatenation
+- c005f405 @putout/printer: type-checker: check for undefined
+- 53ab936b @putout/printer: ArrayExpression: array-inside-call: filesystem
+- 355176db @putout/printer: instrument -> instrumentName
+- b4e4b016 @putout/printer: ExpressionStatement
+- 27872caa @putout/printer: ArrayExpression: newline: string and object
+- 033b2a61 @putout/printer: ArrayExpression: maxElementLengthInOneLine
+- 9766539e @putout/printer: ArrayExpression: newline
+- 7cbdfab4 @putout/printer: is: isParentBlockLike -> isInsideBlockLike
+- 60e0adee @putout/printer: simplify imports
+- ee1df332 @putout/printer: drop support of node < 22
+- 8b47e5ef @putout/printer: jsx-element: indent
+- 3e96a410 @putout/printer: ObjectPattern: calculateLongAssignPattern
+- ea679dad @putout/printer: JSXAttribute: StringLiteral: quote: single -> double
+- 4109cf63 @putout/printer: ObjectPattern: indent
+- f70a8d76 @putout/printer: VariableDeclaration: empty declarations
+- d8062e23 @putout/printer: ObjectPattern: destructuring
+- 7274b61f @putout/printer: ObjectPattern: AssignmentPattern: ObjectExpression: comma
+- a73ce65b @putout/printer: ExpressionStatement: comments
+- 11bdbb7c @putout/printer: ExpressionStatement: AssignmentExpression and then CallEpression
+- 64bec908 @putout/printer:  "\\n'" will be escaped to '\\n\'' instead of '\\n''
+
+feature:
+- dafea766 @putout/printer: eslint-plugin-putout v32.0.0
+- 3366dd5c @putout/printer: MemberExpression: chain: improve
+- e91d0e48 @putout/printer: BlockStatement: apply type checker
+- 8f38cbf6 @putout/printer: BinaryExpression: indent
+- f9276f6b @putout/printer: ArrayExpression: tuple of 3 elements
+- a9cbd6d7 @putout/printer: UnaryExpression: apply type checker
+- 21364838 @putout/printer: ObjectPattern inside ForOfStatement: skip newline
+- 90a1b229 ExpressionStatement: comments: apply type checker
+- ce21084f BinaryExpression: string concatenation: keep first operand on = line: align with eslint-plugin-putout
+- aad4048e @putout/printer: IfStatement: comment block after: indent
+- 4e7f5aa1 @putout/printer: BlockStatement inside ArrayExpression: indent
+- 6fb8d056 @putout/printer: BlockStatement: indent: improve
+- 53871061 @putout/printer: CallExpression: indent: improve
+- 468f060f ImportDeclaration: align with eslint-plugin-putout
+- abb61d7b @putout/printer: ExportNamedDeclaration: blank line before a following function
+- 67837876 @putout/printer: BinaryExpression: do not break line after = for non-string + chains
+- 9d00d54f @putout/printer: BinaryExpression: linebreak style for || and && when a comment forces a line break
+- 4df6c28e @putout/printer: ExpressionStatement: comment: indent
+- 17e212d0 indent block body inside ExportDefaultDeclaration and declarator chains
+- c5cbb532 @putout/printer: ObjectPattern: as fn param
+- 685d63af @putout/printer: ArrayExpression: isTwoStringsDifferentLength: rm useless
+- bbbb132d @putout/printer: align conditional expressions to @putout/eslint-config
+- b9ce1713 @putout/printer: ObjectMethod: leading block comments
+- 1468027d @putout/printer: BinaryExpression: comments: improve
+- aab0f722 @putout/printer: ConditionalExpression: comments: improve
+- 7dd53f04 @putout/printer: comments: simplify
+- 37294ab5 @putout/printer: comments: type checker
+- dcc039da @putout/printer: ExpressionStatement: comments: improve
+- ef1fb2d4 @putout/printer: Statements: comments: simplify
+- f53f725c @putout/printer: CallExpression: comments: improve
+- 4a649dbc @putout/printer: Decorator: improve support
+- fd792b99 @putout/printer: CallExpression: comments: improve
+- da22ea1d @putout/printer: BinaryExpression: comments: improve
+- 4d3a0f5d @putout/printer: comments: simplify
+- d16fbe76 @putout/printer: TSEnumMember: comments: simplify
+- 9ef70bdd @putout/printer: Directive: comments: simplify
+- 4b778dcd @putout/printer: ClassMethod: comments: simplify
+- a7745403 @putout/printer: SwitchStatement: comments
+- 63f30d8e @putout/printer: ClassProperty: comments: simplify
+- 591947ec @putout/printer: SpreadElement: comments: simplify
+- e27532f0 @putout/printer: ObjectProperty: comments: improve
+- 8b19aaa1 VariableDeclarator: comments: improve
+- df1a9dd0 @putout/printer: comments: improve
+- 53e29be3 @putout/printer: type-checker: instrument: add stackIndex
+- b1b2f37b @putout/printer: type-checker: !=
+- 7599dd31 @putout/printer: @putout/plugin-printer v9.0.0
+- 26765033 @putout/printer: isStatementNotExpression: apply type checker
+- 80d1224d @putout/printer: ExportDeclaration: defer (https://github.com/tc39/proposal-deferred-reexports)
+- d8ad8369 @putout/printer: ImportExpression: sync (https://github.com/tc39/proposal-import-sync)
+- cf513b78 @putout/printer: StructDeclaration (https://github.com/tc39/proposal-structs)
+- b8c5a8ef @putout/printer: jsx: indent: improve
+- 6c71fe95 @putout/printer: CallExpression: comment: interanl
+- f4265854 @putout/printer: CallExpression: filled array
+- 1be50363 @putout/printer: CallExpression: isCommaAfterArg: merge
+- 11051c25 @putout/printer: CallExpression: isBreaklineAfterAllArgs
+- 8be3bb39 @putout/printer: CallExpression: isCommaAfterArg
+- 15a37260 @putout/printer: CallExpression: isBreaklineAfterArg
+- edd8d692 @putout/printer: CallExpression: apply type checker
+- 44a6ce0f @putout/printer: StringLiteral: move out
+- fda0e2f3 @putout/printer: ObjectPattern: hasCoupleProperties: apply type checker
+- 3301db7c @putout/printer: ObjectPattern: apply type checker
+- 805d58d3 @putout/printer: ObjectPattern: nested array pattern
+- fd944e84 @putout/printer: TSMethodSignature: optional
+- 2566de61 @putout/printer: ClassDeclaration: definite
+- 6428169a @putout/printer: CallExpression: with first argument chainend call expression: new lines
+- 640e6e16 @putout/printer: return-type
+- 356e5394 @putout/printer: return-type
+- 5cadde8c @putout/printer: FunctionExpression: returnType
+- 45a16f04 @putout/printer: ObjectMethod: printReturnType
+- 455bdcf0 @putout/printer: ConditionalExpression: consequent is ObjectExpression: no multiline
+- fc898517 @putout/printer: ConditionalExpression: multiline: improve support
+- 7d4b662d @putout/printer: TSInstantiationExpression: parens
+- 7224970a @putout/printer: type checker: throw when not not "!"
+- e137edf2 @putout/printer/ CallExpression: simplify
+- 0050ee83 @putout/printer: __putout_processor_sql: add support
+- b5180468 @putout/printer: callMaxArgsInOneLine: add
+- e01b3f21 @putout/printer: CallExpression: simplify
+- 0b780176 @putout/printer: CallExpression: apply type checker
+- 78bf1de0 @putout/printer: jsx: inside call
+- 47afbbf6 @putou/printer: member-expression: chain: simplify
+- 696133f1 @putout/printer: MemberExpression: chain: __a.__b().__c: newline
+- 960728cc @putout/printer: ImportSpecifier: importKind
+- f1f3fd47 @putout/printer: TSParameterProperty: simplify
+- ee348f71 @putout/printer: MaybeDecorators: simplify
+- 4cc792a0 @putout/printer: TSParameterProperty: Decorator
+- 30405c11 @putout/printer: AssignmentExpression inside ExpressionStatement: trailing comment line
+- 3d9aa5f7 @putout/printer: TSExpressionWithTypeArguments
+- 7f0c9669 @putout/printer: ClassDeclaration: ClassAccessorProperty
+- 77adbb66 @putout/printer: DoWhileStatement: inside LabeledStatement
+- 69e67de5 @putout/printer: WhileStatement: inside LabeledStatement
+- 269f03c7 @putout/printer: ExpressionStatement: comments: line: same
+- b8aa2de7 @putout/printer: AssignmentExpression inside ExpressionStatement: comments
+- 64e0fc9a @putout/printer: ExpressionStatement: comments
+- 45cb944d @putout/printer: type-checker: types
+- 510702c0 @putout/printer: type-checker: improve handling of absent arrow
+- 5478906e @putout/printer: ExportDefaultDeclaration: needsSemicolon: simplify
+- 918525a4 @putout/printer: ExportDeclaration: isNewlineAfter: simplify
+- 9e1ea558 @putout/printer: ExportDefaultDeclaration: inside BlockStatement
+- 524967f6 @putout/printer: ObjectExpression inside TSAsExpression
+- 7533ce0b @putout/printer: ObjectExpression inside TSAsExpression: round braces
+- 527905d1 @putout/printer: TSModuleDeclaration: after: newline
+- 9cf1ba3f @putout/printer: export TS types
+- 7c045046 @putout/printer: export TS types
+- 70d59abb @putout/printer: isNextSimpleWithLeadingComments: type checker
+- 72ea26ac @putout/printer: binary-expression: newline
+- 11c8ee02 @putout/printer: ExpressionStatement: isNextSimpleWithLeadingComments: BooleanLiteral
+- b38b9939 @putout/printer: new line before leading Comment, after CallExpression
+- 642d6916 @putout/printer: @babel/parser v8.0.0
+- 2328e39e @putout/printer: TSImportEqualsDeclaration: newline
+- 8a72c279 @putout/printer: ArrayExpression: call: newline
+- 273217d4 @putout/printer: ImportExpression: parens
+- 7c522eae @putout/printer: NewExpression: parens: simplify
+- 7d90cdac @putout/printer: TaggedTemplateExpression: parens: improve support
+- 84a01426 @putout/printer: MemberExpression: parens: improve support
+- 26783f0b @putout/printer: ArrayExpression: newline: strings and object
+- e6d930c3 @putout/printer: supertape v13.2.0
+- 15bd1f83 @putout/printer: montag v2.0.1
+- 6a74d29a @putout/printer: @putout/plugin-promises v20.0.0
+- 61dd049c ArrayExpression: indent
+- 36b495d5 @putout/printer: ArrayExpression: indent
+- 85c0371d @putout/printer: ArrayExpression: long-lines
+- af4396ca @putout/printer: BinaryExpression: inside ReturnStatement
+- a3aea18c @putout/printer: BinaryExpression: inside ReturnStatement
+- 08dda337 @putout/printer: typescript v6.0.2
+- 16455973 @putout/printer: check-dts v1.0.0
+- 115dcd24 @putout/printer: MemberExpression: chain
+- c470f660 @putout/printer: JSXElement: indent
+- 2840175e @putout/printer: JSXElement: apply type-checker
+- 2c116629 @putout/printer: JSXElement: indent
+- 01e8ab4b @putout/printer: type-checker: maybeCutOptions
+- 3e3ee1fb @putout/printer: ObjectPattern: shouldAddNewline: simplify
+- 292d01c0 @putout/printer: ObjectPattern: simplify
+- 18f9fa77 @putout/printer: ObjectPattern: shouldAddNewline: simplify
+- f0f98649 @putout/printer: ObjectPattern: isFunctionParam
+- 6ec8138b @putout/printer: ObjectPattern: isLessThenMaxPropertiesInOneLine
+- 93f8a182 @putout/printer: ObjectPattern: hasAssignObject: simplify
+- fb6c3191 @putout/printer: ObjectPattern: isIndentAfterNewline
+- 6cd87889 @putout/printer: ObjectPattern: isNewlineAfterComma: simplify
+- cbc16cf6 @putout/printer: ObjectPattern: isBreaklineBeforeProperty
+- a78cf04e @putout/printer: ObjectPattern: isCommaAfterProperty
+- c5b21af0 @putout/printer: ObjectPattern: simplify
+- 394ff5e4 @putout/printer: ObjectPattern: calculateLongAssignPattern: simplify
+- 42c8dfd4 @putout/printer: ObjectPattern: isIndentBeforeProperty
+- cc719056 @putout/printer: ArrayExpression: newline
+- 53cdda91 @putout/printer: maxElementsInOneLine: 3
+- e5d67901 @putout/printer: ObjectPattern: isPrevAssignObject: simplify
+- e6812097 @putout/printer: ObjectPattern: comma: simplify
+- 382ab893 @putout/printer: MemberExpression: isLooksLikeChain: simplify
+- cdb2a56d @putout/printer: MemberExpression: isLooksLikeChain: simplify
+- 8166fbad @putout/printer: MemberExpression: simplify
+- f0348951 @putout/printer: BlockStatement: isCallInsideChain: simplify
+- 45c6afd1 @putout/printer: MemberExpression: simplify
+- 6a43e1f8 @putout/printer: MemberExpression: simplify
+- a16f11b5 @putout/printer: LogicalExpression: simplify
+- fdf7e948 @putout/printer: type-checker: comparison
+- 126ac069 @putout/printer: type-checker: boolean: +/-
+- 03c11aa4 @putout/printer: ReturnStatements: maybeSpaceAfterKeyword: simplify
+- 2a0d633a @putout/printer: ReturnStatement: isJSXWithComment
+- 3ee3a689 @putout/printer: ReturnStatement: afterIf
+- 7357126c @putout/printer: ReturnStatement: simplify
+- d5bb6f81 @putout/printer: SwitchStatement: space: improve support
+- d5d64c12 @putout/printer: SwitchStatement: simplify
+- c4f79e0b 2putout/printer: VariableDeclaration: conditions
+- 42ea012f @putout/printer: VariableDeclaration: simplify
+- 1d079dbf @putout/printer: VariableDeclaration: afterIf: skipAfter
+- 2fa7d115 @putout/printer: VariableDeclaration: afterIf: isNextAssign
+- e006bd2b @putout/printer: VariableDeclaration: afterIf: simplify
+- 70a6c993 @putout/printer: VariableDeclration: afterIf: simplify
+- 98623e8b @putout/printer: VariableDeclaration: beforeIf: move out
+- 07e38ad1 @putout/printer: VariableDeclaration: afterIf: move out
+- 30cfca19 @putout/printer: VariableDeclaration: isNeedNewline: simplify
+- 43bb8439 @putout/printer: type-checker: whenTestsEnds: add
+- c797ef4a @putout/printer: type-checker: rm include/exclude
+- 5147c030 @putout/printer: merge-tuples-of-type-checkers
+- de587bae @putout/printer: private imports: comments
+- 7c290de0 @putout/printer: BlockStatement: simplify
+- 0dc390f2 @putout/printer: BlockStatement: indent
+- e18f600c @putout/printer: ArrayExpression: isCommaAfterElement
+- 6f1e1dda @putout/printer: BinaryExpression: isConcatenation
+- ef09754a @putout/printer: ClassDeclaration: simplify
+- 78055e57 @putout/printer: ClassDeclaration: simplify
+- db58dd1e @putout/printer: TSTypeAliasDeclaration: simplify
+- f6db8d05 @putout/printer: maybe-declare
+- 4f2fb238 @putout/printer: is-concatenation
+- 9c1917c4 @putout/printer: BinaryExpression: concatenate: simplify
+- a8f55420 @putout/printer: ObjectExpression: ObjectProperty: isSpaceAfterComma
+- e79a33c6 @putout/printer: ObjectExpression: ObjectProperty: space
+- d206ffa8 @putout/printer: ObjectProperty: isCommaAfterProperty
+- 3bcdf4b5 @putout/printer: ObjectExpression: callWithCallee
+- e2053361 @putout/printer: ObjectExpression: isNewlineAfterProperty
+- c4f998de @putout/printer: ObjectExpression: comma: simplify
+- 2a49a3fd @putout/printer: ObjectExpression: isLinebreakAfterProperty
+- a3281efa @putout/printer: ObjectExpression: isMultiline
+- da64dc70 @putout/printer: ObjectExpression: isCommaAfterProperty
+- 69ff480d @putout/printer: ObjectExpression: hasTrailingComment
+- 50f7e078 @putout/printer: ObjectExpression: isIndentBeforeClosingCurlyBrace
+- 8a3ffb99 @putout/printer: ObjectExpression: isIndentBeforeProperty
+- 3d450fc2 @putout/printer: ObjectExpression: indent
+- d3410bd6 @putout/printer: BlockStatement: simplify
+- 088dab93 @putout/printer: type-checker: array -> set
+- 73fcb2d6 @putout/printer: type-checker: validateResults: add
+- e32d868f @putout/printer: @putout/plugin-minify v12.0.0
+- 00f7cc1e @putout/printer: ArrayExpression: isCommaAfterElement
+- 31aa6f85 @putout/printer: ArrayExpression: isIndentBeforeElement
+- e21a6cda @putout/printer: ArrayExpression: simplify
+- 00b646df @putout/printer: ArrayExpression: maybePrintSpace
+- 56e83f62 @putout/printer: ArrayExpression: maybePrintCommaWithSpace
+- 9be2086c @putout/printer: ArrayExpression: afterIf: simplify
+- 2ccc1851 @putout/printer: ArrayExpression: isCommaBeforeClosingSquareBrace
+- 35e1a1a5 @putout/printer: ArrayExpression: neesComma
+- 284d9a71 @putout/printer: ArrayExpression: isNewlineAfterComma: simplify
+- b16bb59d @putout/printer: ArrayExpression: newline: isNewlineAfterComma
+- 5f0e3294 @putout/printer: @putout/plugin-minify v12.0.0
+- 7a733101 @putout/printer: ArrayExpresison: maybeSecondIndent
+- cfcf1cea @putout/printer: ArrayExpression: isSecondIndent
+- 0acb26a2 @putout/printer: ArrayExpression: isSecondIndent
+- f61d5f4a @putout/printer: ArrayExpression: isHideIndent
+- e4489b6b @putout/printer: ArrayExpression: isNeedIndent
+- c8735743 @putout/printer: isIncreaseIndent: move out: newlinew -> indent
+- d3672b6c @putout/printer: ArrayExpression: newline: isIncreaseIndent
+- 642c80ff @putout/printer: ArrayExpression: indent: isArrayIndented: type-check
+- 9363494a @putout/printer: ArrayExpression: isObjectAfterSimple: type-check
+- 463944a1 @putout/printer: ArrayExpression: isZero -> !Boolean
+- 85a60d67 @putout/printer: type-checker: report
+- 7b1c0f4e @putout/printer: ArrayExpression: isSimpleAfterObject
+- 26746080 @putout/printer: ArrayExpression: isCurrentNewLine: simplify
+- be70a9f5 @putout/printer: type-checker: disable instrument: add support
+- 30ca525f @putout/printer: type-checker: rm deepness
+- 6be0a259 @putout/printer: type-checker: dsl inside array
+- 221c04ec @putout/printer: ArrayExpression: one string
+- b94489a5 @putout/printer: ArrayExpression: no new line when single element
+- 822805c0 @putout/printer: is: getNext -> callWithNext
+- f88bcd43 @putout/printer: TypeChecker: ->
+- a270de90 @putout/printer: ArrayExpression: beforeIf: move out
+- ecbe209f @putout/printer: ArrayExpression: isSimpleBetweenObjects
+- 851f6f90 @putout/printer: ArrayExpression: isSpaceAfterComma
+- ba26d34a @putout/printer: ExpressionStatement: isBreakline
+- 604e849a @putout/printer: ArrayExpression: long identifier: improve support
+- bdd07e7d @putout/printer: isMultiLine: siplify
+- 945a833a @putout/printer: ArrayExpression: newline: isCoupleLines
+- 2ca27519 @putout/printer: ArrayExpression: newline: isStringsInsideArray
+- 488eb713 @putout/printer: ArrayExpression: newline: isSimpleAndObject
+- 246f9dff @putout/printer: ArrayExpression: newline: isIdentifierAndString
+- 56637d1c @putout/printer: ArrayExpression: newline: isStringAndIdentifier
+- caa4682b @putout/printer: ArrayExpression: newline: isStringAndIdentifier
+- 0e9dc1da @putout/printer: ArrayExpression: newline: isMultiline: simplify
+- 103ad2e8 @putout/printer: ExpressionStatement: isBreakline
+- 04c19c38 @putout/printer: ExpressionStatement: isNextToAssignmentCall: simplify
+- 4bcbd61d @putout/printer: ExpressionStatement: isNextStatementWithBlockComment: simplify
+- a37fa720 @putout/printer: ExpressionStatement: rm is-inside-assign-next-assign-function
+- 858c2821 @putout/printer: ExpressionStatement: rm not
+- 835b62fd @putout/printer: ExpressionStatement: isBreakline: add
+- 731dfcef @putout/printer: ExpressionStatement: afterIf: move out
+- a3cfc71c @putout/printer: ExpressionStatement: hasTrailingCommentNotCoupleLines
+- e4d80b94 @putout/printer: ExpressionStatement: isTopParentLast: simplify
+- 07e08622 @putout/printer: ExpressionStatement: isTopParentLast
+- 2813ca6a @putout/printer: ExpressionStatement: isIndent
+- 69edc4ea @putout/printer: ExpressionStatement: beforeIf: simplify
+- 28714bdf @putout/printer: ExpressionStatement: afterIf: simplify
+- 7b10aa80 @putout/printer: ExpressionStatement: isBeforeElse: simplify
+- 22d510e2 @putout/printer: ObjectExpression: isLogicalArgument
+- 69fe9287 @putout/printer: ObjectExpression: isManyLines: merge
+- 5066c76c @putout/printer: isOneLine -> isManyLines
+- 050d709b @putout/printer: ObjectExpression: isOneline: simplify
+- 5a991b68 @putout/printer: FunctionDeclaration: simplify
+- 6315e3c5 @putout/printer: BlockStatement: simplify
+- d29c6dee @putout/printer: ObjectExpression: isInsideTupleLike: simplify
+- e4ee1c0b @putout/printer: ObjectExpression: isMemberExpressionCallee: simplify
+- e1df5a9c @putout/printer: isThirdObjectInsideArray: rm
+- c90efb6d ObjectExpression: isInsideExpression: reuse from NewExpression
+- 84b86bbc @putout/printer: VariableDeclaration: isInsideBody: reuse in ObjectExpression
+- 5b851cae @putout/printer: VariableDeclaration: isInsideBody: simplify
+- 08b72074 @putout/printer: VariableDeclaration: inside ForStatement
+- dda61cc8 @putout/printer: type-check-coverage: check for only
+- dd7f8745 @putout/printer: VariableDeclaration: inside ForOfStatement: indent
+- 2b1dbb48 @putout/printer: check-types: instrument
+- a19962d7 @putout/printer: IfStatement: simplify
+- fc6658a5 @putout/printer: IfStatement: apply typeChecker
+- fb3a93dd @putout/printer: type-checker: export
+- 854491c1 @putout/printer: VariableDeclaration: simplify
+- a7052b7d @putout/printer: VariableDeclaration: after: simplify
+- d58a782a @putout/printer: @putout/plugin-printer v8.0.0
+- de71a6bb @putout/printer: VariableDeclaration: skipAfter
+- abe666da VariableDeclaration: isNeedNewline
+- e4586963 @putout/printer: VariableDeclaration: isSemicolon
+- d3885262 @putout/printer: VariableDeclaration: isInsideIf
+- 4eee108f @putout/printer: is: isParentProgram -> isInsideProgram
+- ca12fa7e is: isParentBlock -> isInsideBlock
+- 1aaf9422 @putout/printer: ArrayExpression: newline: is more then max element length in one line
+- a0d465b0 @putout/printer: maxElementLengthInOneLine: 10 -> 15
+- eea22aea @putout/printer: BlockStatement: newline: simplify
+- c9c9f346 @putout/printer: BlockStatement: isMethodOrArrow: simplify
+- 010780cb @putout/printer: private-imports: #type-checker
+- 9a4b9382 BlockStatements: apply type-checker
+- 9357d367 type-checker: simplify
+- 913e8eda @putout/printer: type-checker: expression
+- 34f87b76 @putout/printer: type-checker: improve dsl
+- 4524e4fc @putout/printer: type checker: add
+- 74547b61 @putout/printer: type-checker: add
+- aa951ef8 @putout/printer: IfStatement: trailing comments
+- 3c156831 @putout/printer: isParentBlock: reuse
+- 08981fd4 @putout/printer: WhileStatement: trailng comments: improve support
+- abfacc76 @putout/printer: superc8 v12.2.4
+- 0ff4fb33 @putout/printer: @putout/eslint v6.0.0
+- aa359817 @putout/printer: #mark: add
+- 52f16d24 @putout/printer: IfStatement: comments with next sibling
+- 30fefcb4 @putout/printer: IfStatement: trailing comments: improve support
+- 17f86eb0 @putout/printer: IfStatement: trailing comments
+- cc0746da @putout/printer: private import: #types
+- 0e9fa7fb @putout/printer: move out indent
+- c7f82490 @putout/printer: printer: simplify
+- d2f8005f @putout/printer: tokenize: printer: add
+- 89ae686a tokenize: rm useless round
+- e4edea2e @putout/printer: comments: improve support
+- 40c01d1f @putout/printer: rendy v5.0.0
+- 4db4f2b3 @putout/printer: types: maybeVisitor: return type
+- 3811a520 @putout/printer: TSDeclareFunction: no returnType
+- 206f251a @putout/printer: redlint v6.0.0
+- 90d9f979 @putout/printer: putout v42.0.1
+- 2a805c83 @putout/printer: madrun v13.0.0
+- 316c6d49 @putout/printer: eslint-plugin-putout v31.0.0
+- b38077be @putout/printer: escover v6.0.0
+- a36080de @putout/printer: @putout/plugin-promises v19.0.0
+- 1512671d @putout/printer: types: maybeVisitor, visitors
+- a27d2f61 @putout/printer: ReturnStatement after TryStatement
+- e9709871 @putout/printer: DoWhileStatement: semicolon
+- 2bcb1e26 @putout/printer: ExportAllDeclaration: import attributes
+- 26a5a19e @putout/printer: ExportDeclaration: import attributes
+- 7cb116cc @putout/printer: ArrayExpression: ObjectExpression, after StringLiteral/TemplateLiteral: indent
+- 7a5f660c @putout/printer: eslint v10.0.0
+- ec786033 @putout/printer: ObjectPattern: split to couple files
+- 471f1f05 @putout/printer: ObjectPattern: couple assigns
+- d606ed83 @putout/printer: json: isJSON -> isJSONGroup
+- 3582be2c @putout/printer: SpreadElement inside ObjectExpression: improve support
+- b206c363 @putout/printer: eslint-plugin-putout v30.0.0
+- 6c38c721 @putout/printer: TSConditionalType: parens
+- 06823ba2 @putout/printer: print-params -> #print-params
+- 8bbeef9f @putout/printer: maybe-parens -> #maybe-parens
+- c6d5b2d9 @putout/printer: TSNonNullExpression: improve support
+- 83bda2d5 apply private imports (https://github.com/coderaiser/putout/commit/b27db6567429e6c93207c23153a672b8aacdb8be)
+- 183f7ba5 @putout/printer: supertape v12.0.9
+- cfa04f4d @putout/printer: fullstore v4.0.0
+- 399ad3d1 @putout/printer: estree-to-babel v12.0.0
+- 26412808 @putout/printer: @putout/operator-json v3.1.0
+- ea8a6fec @putout/printer: @babel/parser v7.28.5
+- b33d0626 @putout/printer: migrate to ESM
+- dcd78dd5 @putout/printer: redlint v5.0.2
+- 45b45707 @putout/printer: goldstein v7.0.0
+- 97a49ebf @putout/printer: madrun v12.0.0
+- 063fda07 @putout/printer: samadhi v4.0.2
+- 3ff6ea53 @putout/printer: try-catch v4.0.6
+- 09f5c5ab @putout/printer: @putout/eslint v5.0.2
+- 8558f03d @putout/printer: ExportDeclaration: export default from: add support
+- 039ab4a0 @putout/printer: SwitchCase: maybe space after case
+- 34371e9c @putout/printer: MemberExpression: chain: improve support
+- 5c8c2ff3 @putout/printer: TSTypeLiteral: indent
+- 6419576e @putout/printer: TSImportType: trailing comma
+- e0a7a891 @putout/printer: TSPropertySignature: comments: improve support
+- 12932870 @putout/printer: ClassDeclaration: implements: improve support
+- f8a62fa1 @putout/printer: TSInterfaceDeclaration: improve support of extends
+- 0a627818 @putout/printer: escover v5.0.0
+- ca1d7485 @putout/printer: putout v41.0.0
+- 8464bc88 @putout/printer: TSImportType: argument -> source
+- 79e538aa @putout/printer: ImportDeclaration: drop support of assertions
+- 4a62b808 @putout/printer: @putout/operate v15.0.0
+- 18767846 @putout/printer: @putout/compare v19.0.1
+- 0a777ac3 @putout/printer: eslint-plugin-putout v29.0.0
+- b0874ca5 @putout/printer: @putout/babel v5.0.0
+- b47c2fcc @putout/printer: ObjectPattern: properties: leadingComments
+- cd2a315d @putout/printer: MemberExpression: object is ObjectExpression: inside ArrowFunctionExpression
+- c388dfa9 @putout/printer: IfStatement: consiquent is TryCatchStatement: add newline before else
+- c929351c @putout/printer: ObjectPattern: calculateLongAssignPattern: simplify
+- 366a0cad @putout/printer: ObjectPattern: computed: maxPropertiesLengthInOneLine check
+- 96e0b136 @putout/printer: TSOptionalType: add
+- 4b07c764 @putout/printer: TSTypeParameter: default
+- d10b125e @putout/printer: ForStatement inside LabeledStatement: indent
+- be1ec5d8 @putout/printer: WithStatement: add
+- b2b35275 @putout/printer: TSTemplateLiteralType: add
+- 996f599c @putout/printer: jsx: nested indent: improve support
+- a3a3776b @putout/printer: ObjectPattern: simplify
+- cb01e21b @putout/printer: ObjectPattern: simplify
+- 9258c6c6 @putout/printer: ObjectPattern: comma
+- 4e11751c @putout/printer: @putout/plugin-minify v11.2.1
+- 0eb1ddd7 @putout/printer: JSXText: no extra
+- f518cd65 @putout/printer: SequenceExpression: leadingComments inside AssignmentExpressions: improve
+- a7fd7ccc @putout/printer: AssignmentExpression: comments: inside SequenceExpression
+- 21ff87d6 @putout/printer: AssignmentExpression: maybeParens
+- 3357c631 @putout/printer: AssignmentExpression: leadingComments: CommentBlock
+- da01c40a @putout/printer: AssignmentExpression: inside ReturnStatement with leadingComments (coderaiser/putout#235)
+- 3e566b05 @putout/printer: VoidPattern: add
+- 1a38da6d @putout/printer: ExportDeclaration: add newline before VariableDeclaration
+- 92ef795b @putout/printer: EmptyStatement: new line
+- b6adcd18 @putout/printer: types: namespace -> declare
+- eb9c687b @putout/printer: TSModuleDeclaration: ClassDeclaration inside ExportNamedDeclaration
+- 950dccec @putout/printer: TSModuleDeclaration: kind === global
+- bd895adb @putout/printer: ImportAttribute: improve
+- 26c8d242 @putout/printer: WhileStatement/DoWhileStatement: minify
+- 64809ba9 @putout/printer: eslint-plugin-putout v28.0.0
+- edd66b25 @putout/printer: MemberExpresison: both identifiers inside nested MemberExpression call
+- 9419ded6 @putout/printer: hasTrailingCommentsPrinter
+- eb8d16f0 ExpressionStatement: inside IfStatement
+- 57013dc2 @putout/printer: ExpressionStatement: inside BlockStatement: leading comment
+- f2f187fa @putout/printer: ExpressionStatement inside ArrowFunction: leadinging comment
+- 0afbf8d3 @putout/printer: @putout/plugin-printer v6.0.0
+- 3576b80d @putout/printer: ImportDeclaration: comments before ExpressionStatement
+- 54874b0b @putout/printer: ObjectPattern: useless indent inside VariableDeclaration
+- 6dce866a @putout/printer: DirectiveLiteral: no raw
+- 0e7e5afb @putout/printer: ArrayExpression: maxElementLengthInOneLine: add
+- 3317e106 @putout/printer: Identifier: typeAnnotation: do not print inside SequenceExpression, MemberExpression
+- 9df3a3b1 @putout/printer: ObjectPattern: newline
+- 80223590 @putout/printer: ObjectPattern: AssignObject: after property
+- 348901a3 @putout/printer: ArrayExpression: maxElementsOneLine: 0
+- e67a827a @putout/printer: ObjectPattern: Assign: improve
+- c41eda67 @putout/printer: Decorator: printLeadingCommentLine
+- 88d8cd48 @putout/printer: @putout/plugin-react-hooks v9.0.0
+- 57495a14 @putout/printer: @putout/operate v14.0.1
+- 729d415d @putout/printer: get rid of Record and Tuple (https://github.com/tc39/proposal-record-tuple/issues/394)
+- 78766ab8 @putout/printer: @putout/compare v18.0.0
+- 3c01d9dd @putout/printer: @putout/plugin-promises v18.0.0
+- 12f51304 @putout/printer: @putout/babel v4.0.1
+- 52f2dd28 @putout/printer: eslint-plugin-putout v27.0.0
+- da135a00 @putout/printer: ExportDeclaration: trailingComma
+- b8b94007 @putout/printer: ObjectExpression: ObjectMethod: trailingComma
+- 7f6b6950 ReturnStatement: inside LabeledStatement
+- ec635c37 @putout/printer: ImportDeclaration: printTrailingCommentsBlock
+- 639c0916 @putout/printer: comment: block: trailing: before export
+- cef7b0e2 @putout/printer: comments: block: trailing
+- 15f94afe @putout/printer: FunctionExpression inside 3-elements ArrayExpression tuple
+- b9d93167 @putout/printer: function: params: printAfterClose -> printBeforeClose
+- 2c80b2db @putout/printer: export: params
+- c15e8d13 @putout/printer: json: string-literal
+- fb50b99c @putout/printer: supertape v11.1.0
+- 7e46e0a3 @putout/printer: samadhi v3.0.3
+- d4222cfd @putout/printer: putout v40.0.1
+- f24d29d7 @putout/printer: goldstein v6.0.1
+- 72a05df8 @putout/printer: estree-to-babel v11.0.2
+- 36aefdfc @putout/printer: check-dts v0.9.0
+- bcb7a536 @putout/printer: @putout/plugin-react-hooks v8.0.1
+- 809bfe2a @putout/printer: @putout/plugin-react-hook-form v6.0.0
+- b5c91ecb @putout/printer: @putout/plugin-promises v17.0.0
+- 6c244266 @putout/printer: @putout/compare v17.0.0
+- 79674c6f @putout/printer: VariableDeclaration: react-hooks
+- 544d8fe6 @putout/printer: VariableDeclarator: simplify
+- 385615c4 @putout/printer: IfStatement: newline after
+- 6646321f @putout/printer: ArrayExpression: nested triple
+- 8ea46f37 @putout/printer: ExpressionStatement: after CallExpression: indent
+- 77620411 @putout/printer: ExpressionStatement: next is CallExpression with leading comment
+- 4b1fb654 @putout/printer: FunctionDeclaration: newline
+- 7f68d52a @putout/printer: ObjectPattern: maxPropertiesLengthInOneLine: NumericLiteral
+- 10da8964 @putout/printer: ExportNamedDeclaration inside BlockStatement
+- ba190fc0 @putout/printer: IfStatement: newline
+- 9dbf7e8b @putout/printer: drop support of node < 20
+- 8f910664 Function inside ExportDefaultDeclaration before VariableDeclaration
+- 3a6823ed @putout/printer: redlint v4.0.0
+- 84e64088 @putout/printer: putout v39.0.2
+- 4ec43d28 @putout/printer: @putout/plugin-printer v5.0.0
+- 3876920d @putout/printer: madrun v11.0.0
+- 1a895dd9 @putout/printer: eslint-plugin-putout v26.0.2
+- 982f309e @putout/printer: is: simplify
+- abbfbcef @putout/printer: improve support of ObjectExpressions inside ArrayExpressions
+- b4f00b3e @putout/printer: TSInterfaceDeclaration: couple extends
+- 6a5607b4 @putout/printer: @putout/plugin-react-hooks v7.0.0
+- b9c50484 @putout/printer: @putout/plugin-minify v10.0.0
+- 87aed300 @putout/printer: third object in ArrayExpression
+- 4387ef78 @putout/printer: AssignmentExpression: add semicolon even when not inside ExpressionStatement but when inside BlockStatement or Program
+- 1bb2f28f @putout/printer: @putout/eslint v4.1.0
+- c0c807f5 @putout/printer: eslint-plugin-putout v25.0.1
+- cc5b1728 @putout/printer: ObjectExpression inside ArrayExpression
+- 8fd30421 @putout/printer: add ability to set escapeSingleQuotes/escapeDoubleQuotes according to format (coderaiser/putout#230)
+
 2026.12.08, v18.57.5
 
 feature:
