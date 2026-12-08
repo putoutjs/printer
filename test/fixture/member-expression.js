@@ -18,3 +18,16 @@ const isIf = (path) => path.parentPath.parentPath.isIfStatement();
 const elements = path.get('elements')
     .filter(isStringLiteral)
     .filter(hasValue);
+
+const whatever = path
+    .get
+    .whatever
+    .filter(isStringLiteral)
+    .filter(hasValue);
+
+const result = container
+    .of(1, path /* c */
+
+    .get, 2)
+    .filter(isStringLiteral)
+    .filter(hasValue);
