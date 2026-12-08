@@ -1,3 +1,8 @@
+2026.12.08, v18.57.6
+
+fix:
+- 23ab3bb0 @putout/printer: ArrayExpression: multiline list of tuples
+
 2026.12.08, v18.57.5
 
 feature:
