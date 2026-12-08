@@ -1,3 +1,8 @@
+2026.12.08, v18.57.7
+
+fix:
+- edc8c5c5 @putout/printer: MemberExpression: comments: improve
+
 2026.12.08, v18.57.6
 
 fix:
