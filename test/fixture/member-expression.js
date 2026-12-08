@@ -27,7 +27,6 @@ const whatever = path
 
 const result = container
     .of(1, path /* c */
-
     .get, 2)
     .filter(isStringLiteral)
     .filter(hasValue);
