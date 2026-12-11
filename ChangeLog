@@ -1,3 +1,8 @@
+2026.12.11, v18.57.9
+
+fix:
+- 9e89fe52 @putout/printer: AssignmentExpression: keep parens: callee, tag, test, await, extends
+
 2026.12.08, v18.57.8
 
 feature:
