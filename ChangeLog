@@ -1,3 +1,8 @@
+2026.12.12, v18.57.12
+
+fix:
+- da18d517 @putout/printer: VariableDeclaration: don't add newline when next uses current
+
 2026.12.12, v18.57.11
 
 fix:
