@@ -1,3 +1,8 @@
+2026.12.13, v18.57.13
+
+fix:
+- eb1b2271 @putout/printer: RegExpLiteral: preserve flags when raw is missing
+
 2026.12.12, v18.57.12
 
 fix:
