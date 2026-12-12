@@ -1,3 +1,8 @@
+2026.12.12, v18.57.10
+
+feature:
+- 4839f120 @putout/printer: VariableDeclaration: no newline before declaration with chain
+
 2026.12.11, v18.57.9
 
 fix:
