@@ -1,4 +1,4 @@
-type E = 
+type E =
     | A
     | B
     | C
