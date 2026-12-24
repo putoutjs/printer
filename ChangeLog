@@ -1,3 +1,21 @@
+2026.12.24, v18.59.0
+
+fix:
+- 25f63204 @putout/printer: TSTypeAliasDeclaration: no space before multiline union
+- 2a8fc823 @putout/printer: TSTupleType: indent only multiline tuple
+- 3925fb37 @putout/printer: TSModuleBlock: indent nested namespace
+- 406acc54 @putout/printer: ObjectExpression: space after comma that follows spread
+- 65edae80 @putout/printer: CallExpression: keep arguments on separate lines
+- ac238dc3 @putout/printer: DoWhileStatement: keep blank line after
+- 3c4ba0b9 @putout/printer: ExportAllDeclaration: keep blank line after
+- 38bac941 @putout/printer: EmptyStatement: indent inside loop
+- fcbbf823 @putout/printer: ArrayExpression: no indent before element on line of previous object
+- aa5b9139 @putout/printer: ObjectExpression: no spaces inside empty object
+- a2ea1d06 @putout/printer: ObjectExpression: indent object of tuple on own line
+- 7c70a2e2 @putout/printer: ArrayExpression: no extra indent of call argument inside array
+- 5947ddd2 @putout/printer: BinaryExpression: concatenation: no extra indent of left operand
+- 449c01aa @putout/printer: ArrayExpression: indent elements of nested array on own line
+
 2026.12.22, v18.58.0
 
 feature:
