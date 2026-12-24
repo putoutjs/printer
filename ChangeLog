@@ -1,3 +1,8 @@
+2026.12.24, v18.59.1
+
+fix:
+- 40fa8239 @putout/printer: BinaryExpression: exponentiation: add missing parens (#12)
+
 2026.12.24, v18.59.0
 
 fix:
