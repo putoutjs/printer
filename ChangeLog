@@ -1,3 +1,8 @@
+2026.12.25, v18.59.3
+
+fix:
+- fbbf5748 @putout/printer: indent of block inside awaited chain, no space before broken concatenation in arrow
+
 2026.12.25, v18.59.2
 
 fix:
