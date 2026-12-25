@@ -1,3 +1,8 @@
+2026.12.25, v18.59.2
+
+fix:
+- 2f7891ca @putout/printer: ArrayExpression: indent of tuple with object in the middle, element after object
+
 2026.12.24, v18.59.1
 
 fix:
