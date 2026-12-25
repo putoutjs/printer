@@ -1,3 +1,8 @@
+2026.12.25, v18.59.7
+
+fix:
+- 3458e2ff @putout/printer: AssignmentExpression: print chain on one line
+
 2026.12.25, v18.59.6
 
 fix:
