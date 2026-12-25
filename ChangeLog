@@ -1,3 +1,8 @@
+2026.12.25, v18.59.6
+
+fix:
+- 9e139143 @putout/printer: TSInterfaceDeclaration: print extends after type parameters on the same line
+
 2026.12.25, v18.59.5
 
 fix:
