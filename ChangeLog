@@ -1,3 +1,10 @@
+2026.12.25, v18.59.4
+
+fix:
+- 271852ec @putout/printer: TryStatement: double indent of next statement inside block
+- d35ca87c @putout/printer: ArrayExpression: indent of closing bracket in tuple with number and array
+- 968a5004 @putout/printer: ArrayExpression: indent of tuple with member and object
+
 2026.12.25, v18.59.3
 
 fix:
