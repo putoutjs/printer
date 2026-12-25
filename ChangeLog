@@ -1,3 +1,11 @@
+2026.12.25, v18.59.5
+
+fix:
+- 836368d9 @putout/printer: JSX: indent of statement and element inside fragment
+- a7345e12 @putout/printer: IfStatement: space before else block after not block consequent
+- e7d83202 @putout/printer: ThrowStatement: double indent of next statement
+- 80c12087 @putout/printer: ArrayExpression: indent of tuple with string and array of objects
+
 2026.12.25, v18.59.4
 
 fix:
