@@ -1,3 +1,8 @@
+2026.12.25, v18.60.0
+
+feature:
+- 58e59fe1 @putout/printer: decorators: ObjectExpression, AssignmentPattern
+
 2026.12.25, v18.59.7
 
 fix:
