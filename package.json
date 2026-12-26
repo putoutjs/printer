@@ -68,6 +68,7 @@
     "#is": "./lib/tokenize/is.js",
     "#mark": "./lib/tokenize/mark.js",
     "#maybe-parens": "./lib/tokenize/maybe/maybe-parens.js",
+    "#is-required-parens": "./lib/tokenize/maybe/is-required-parens.js",
     "#maybe-declare": "./lib/tokenize/maybe/maybe-declare.js",
     "#params": "./lib/tokenize/expressions/function/params.js",
     "#return-type": "./lib/tokenize/expressions/function/return-type.js",

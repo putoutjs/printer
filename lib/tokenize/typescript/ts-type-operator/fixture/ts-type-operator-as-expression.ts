@@ -1,0 +1,1 @@
+const a = x as (keyof Db['orm']['public'])[];
