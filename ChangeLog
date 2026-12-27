@@ -1,3 +1,8 @@
+2026.12.27, v18.61.0
+
+feature:
+- 89b80916 @putout/printer: TSTypeOperator: add support of parens of type operands
+
 2026.12.25, v18.60.0
 
 feature:
