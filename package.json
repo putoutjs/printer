@@ -62,6 +62,7 @@
   ],
   "imports": {
     "#test/printer": "./test/print-extension/print-extension.js",
+    "#test/remove-loc": "./test/remove-loc.js",
     "#test/fixture": "./test/fixture.js",
     "#printer": "./lib/printer.js",
     "#test": "./test/create-test.js",
