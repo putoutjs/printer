@@ -1,3 +1,10 @@
+2026.12.28, v18.61.1
+
+feature:
+- 4fdc882c @putout/printer: @putout/plugin-react-hooks v10.0.0
+- d8fda539 @putout/printer: ObjectPattern: line breaks inside array pattern of params
+- f3edddb9 @putout/printer: maybeTypeAnnotation: apply type checker
+
 2026.12.27, v18.61.0
 
 feature:
