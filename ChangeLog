@@ -1,3 +1,8 @@
+2026.12.29, v18.61.2
+
+fix:
+- a1ce382c @putout/printer: TSTypeLiteral: remove indent inside one-line type argument
+
 2026.12.28, v18.61.1
 
 feature:
