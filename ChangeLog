@@ -1,3 +1,9 @@
+2026.12.30, v18.62.0
+
+feature:
+- 0c37372b @putout/printer: decorators: add trailing comma to params
+- 84d418eb @putout/printer: TSParameterProperty: simplify
+
 2026.12.29, v18.61.3
 
 fix:
