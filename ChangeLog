@@ -1,3 +1,8 @@
+2026.12.30, v18.62.8
+
+fix:
+- 7b6f64e1 @putout/printer: CallExpression: indent of conditional argument in chain
+
 2026.12.30, v18.62.7
 
 fix:
