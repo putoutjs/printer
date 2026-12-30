@@ -1,3 +1,8 @@
+2026.12.30, v18.62.1
+
+feature:
+- b6dcddc3 @putout/printer: TSUnionType: split long unions inside arrays
+
 2026.12.30, v18.62.0
 
 feature:
