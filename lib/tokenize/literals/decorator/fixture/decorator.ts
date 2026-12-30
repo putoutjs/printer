@@ -12,7 +12,7 @@ export class AccessibilityManager extends Disposable {
         // @ts-expect-error
         @ICoreBrowserService private readonly _coreBrowserService: ICoreBrowserService,
         // @ts-expect-error
-        @IRenderService private readonly _renderService: IRenderService
+        @IRenderService private readonly _renderService: IRenderService,
     ) {
         super();
     }

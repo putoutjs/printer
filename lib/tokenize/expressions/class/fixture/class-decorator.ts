@@ -4,6 +4,6 @@ export class ParseController {}
 @Injectable()
 export class GithubService {
     constructor(
-        @Inject('OCTOKIT') private readonly octokit: Octokit
+        @Inject('OCTOKIT') private readonly octokit: Octokit,
     ) {}
 }

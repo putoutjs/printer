@@ -1,6 +1,6 @@
 class B {
     constructor(
         // c
-        @a x
+        @a x,
     ) {}
 }

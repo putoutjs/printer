@@ -2,6 +2,6 @@ class B {
     constructor(
         @a private x: string,
         // c
-        private y: string
+        private y: string,
     ) {}
 }
