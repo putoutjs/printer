@@ -1,3 +1,8 @@
+2026.12.30, v18.62.2
+
+fix:
+- 3089a29c @putout/printer: ArrayExpression: indent of identifier and call tuple
+
 2026.12.30, v18.62.1
 
 feature:
