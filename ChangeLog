@@ -1,3 +1,8 @@
+2026.12.30, v18.62.5
+
+fix:
+- ac7d9953 @putout/printer: ArrayExpression: indent of string and object with more elements
+
 2026.12.30, v18.62.4
 
 fix:
