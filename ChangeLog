@@ -1,3 +1,8 @@
+2026.12.30, v18.62.9
+
+fix:
+- fa40d02b @putout/printer: TryStatement: blank line after finally
+
 2026.12.30, v18.62.8
 
 fix:
