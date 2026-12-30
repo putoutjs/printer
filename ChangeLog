@@ -1,3 +1,8 @@
+2026.12.30, v18.62.6
+
+fix:
+- 0e3b02c1 @putout/printer: ArrayExpression: indent of chain in last element
+
 2026.12.30, v18.62.5
 
 fix:
