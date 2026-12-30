@@ -1,0 +1,1 @@
+readonly.shown = signal<{[key: string]: string}>({});
