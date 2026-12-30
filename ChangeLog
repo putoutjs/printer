@@ -1,3 +1,8 @@
+2026.12.30, v18.62.4
+
+fix:
+- e1a58c82 @putout/printer: BlockStatement: indent inside chain in arrow body
+
 2026.12.30, v18.62.3
 
 fix:
