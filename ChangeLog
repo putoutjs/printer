@@ -1,3 +1,8 @@
+2026.12.30, v18.62.3
+
+fix:
+- 641c0d1c @putout/printer: TSIndexSignature: single member inside type argument
+
 2026.12.30, v18.62.2
 
 fix:
