@@ -1,3 +1,8 @@
+2026.12.31, v18.62.13
+
+fix:
+- be218e8d @putout/printer: TSAsExpression: no parens in optional call argument
+
 2026.12.31, v18.62.12
 
 fix:
