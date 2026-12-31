@@ -1,3 +1,8 @@
+2026.12.31, v18.62.12
+
+fix:
+- 435a1606 @putout/printer: ArrayPattern: indent of nested object in array pattern
+
 2026.12.31, v18.62.11
 
 fix:
