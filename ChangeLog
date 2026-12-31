@@ -1,3 +1,8 @@
+2026.12.31, v18.62.11
+
+fix:
+- 70c2de5e @putout/printer: CallExpression: indent of arrow returning object in chain
+
 2026.12.31, v18.62.10
 
 fix:
