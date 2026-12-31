@@ -1,3 +1,8 @@
+2026.12.31, v18.62.14
+
+fix:
+- 7d3163f4 @putout/printer: ObjectPattern: couple assigns inside ForOfStatement
+
 2026.12.31, v18.62.13
 
 fix:
