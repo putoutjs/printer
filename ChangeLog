@@ -1,3 +1,11 @@
+2027.01.01, v18.63.0
+
+fix:
+- 89a9f9cb @putout/printer: array-expression: keep nested array with array sibling multiline
+
+feature:
+- 9c1269d1 @putout/printer: ArrayExpression: newline: apply type checker
+
 2026.12.31, v18.62.14
 
 fix:
