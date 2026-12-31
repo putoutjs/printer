@@ -1,3 +1,8 @@
+2026.12.31, v18.62.10
+
+fix:
+- 7eaf102c @putout/printer: TSAsExpression: no parens in new argument
+
 2026.12.30, v18.62.9
 
 fix:
