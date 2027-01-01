@@ -10,11 +10,7 @@
     ".": "./lib/printer.js",
     "./is": "./lib/tokenize/is.js",
     "./params": "./lib/tokenize/expressions/function/params.js",
-    "./return-type": "./lib/tokenize/expressions/function/return-type.js",
-    "./type-checker": "./lib/tokenize/type-checker/type-checker.js",
-    "./type-checker/instrument": "./lib/tokenize/type-checker/instrument.js",
-    "./type-checker/report": "./lib/tokenize/type-checker/report.js",
-    "./type-checker/when-tests-ends": "./lib/tokenize/type-checker/when-tests-ends.js"
+    "./return-type": "./lib/tokenize/expressions/function/return-type.js"
   },
   "repository": {
     "type": "git",
@@ -75,10 +71,7 @@
     "#return-type": "./lib/tokenize/expressions/function/return-type.js",
     "#import-attributes": "./lib/tokenize/statements/import-declaration/import-attribute.js",
     "#types": "./lib/types.js",
-    "#type-checker": "./lib/tokenize/type-checker/type-checker.js",
-    "#type-checker/instrument": "./lib/tokenize/type-checker/instrument.js",
-    "#type-checker/report": "./lib/tokenize/type-checker/report.js",
-    "#type-checker/when-tests-ends": "./lib/tokenize/type-checker/when-tests-ends.js",
+    "#type-checker": "@putout/type-checker",
     "#is-concatenation": "./lib/tokenize/expressions/binary-expression/is-concatenation.js",
     "#comments": "./lib/tokenize/comments/comments.js",
     "#property-comments": "./lib/tokenize/comments/comments-printer/property-comments.js"
