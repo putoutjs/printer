@@ -96,7 +96,7 @@ print(ast, {
     },
     semantics: {
         comments: true,
-        maxSpecifiersInOneLine: 2,
+        maxSpecifiersInOneLine: 3,
         maxElementsInOneLine: 3,
         maxArgsInOneLine: 100,
         maxElementLengthInOneLine: 15,
