@@ -1,3 +1,9 @@
+2027.01.01, v19.0.0
+
+feature:
+- 24fe20b0 @putout/printe: maxSpecifiersInOneLine: 2 -> 3
+- 1b87e42b @putout/printer: remove type-checker export, use @putout/type-checker instead
+
 2027.01.01, v18.63.2
 
 fix:
