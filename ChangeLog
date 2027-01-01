@@ -1,3 +1,8 @@
+2027.01.01, v18.63.2
+
+fix:
+- 5abca99d @putout/printe: revert: keep short imports on one line
+
 2027.01.01, v18.63.1
 
 fix:
