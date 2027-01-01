@@ -1,3 +1,8 @@
+2027.01.01, v19.0.1
+
+feature:
+- 7c315761 @putout/printer: #type-checker -> @putout/type-checker
+
 2027.01.01, v19.0.0
 
 feature:
